@@ -1,0 +1,121 @@
+*{
+    font-family : "Montserrat";
+}
+
+header {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+.bg {
+    background: linear-gradient(135deg, #ff6600 60%, #ffff80);
+}
+
+.head_title {
+    text-align: center;
+    color: black;
+    background: linear-gradient(135deg, #ff6600 60%, #ffff80);
+    padding: 8px;
+    border-radius: 2px;
+    box-shadow : 0 4px 8px rgba(0, 0, 0, 0.1);;
+    
+}
+
+header nav ul {
+    padding: 0;
+}
+
+ul {
+    list-style-type: none;
+}
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+li {
+    margin-bottom: 16px;
+}
+header nav ul li a {
+    color: #000033;
+    text-decoration: none;
+    font-weight: bold;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.articleplacement {
+    margin: 2px;
+    text-align: center;
+    align-items: center;
+    padding: 10px;
+}
+
+section {
+    text-align: center;
+    padding: 4px;
+    margin: 10px;
+}
+
+
+.plaintable {
+    background : white;
+}
+table {
+    text-align: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+tr:nth-child(even) {
+    background-color:#ffcc66;
+}
+
+tr:hover {
+    background: linear-gradient(90deg, rgba(255,229,0,0.7441177154455532) 10%, rgba(203,121,68,0.6908964269301471) 35%, rgba(94,51,4,1) 95%);
+}
+tr:nth-child(even):hover {
+    background: linear-gradient(90deg, rgba(94,51,4,0.710504270067402) 10%, rgba(203,121,68,0.6908964269301471) 35%, rgba(239,255,0,1) 95%);
+    color: white;
+}
+
+th, td {
+    text-align: center;
+    padding: 8px;
+    border-bottom: 0.25px solid #ddd;
+}
+
+th {
+  background-color: #b35900;
+}
+
+.recipe_title {
+    font-size: 2.5em;
+    background: linear-gradient(90deg, rgba(13,4,0,0.5718662464985995) 0%, rgba(105,102,10,0.3449754901960784) 25%, rgba(196,159,23,1) 100%);
+}
+footer {
+    padding-top: 6px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+img {
+    aspect-ratio: 3/2;
+    width: 100%;
+}
+.normalimg {
+    width: 400px;
+    height:400px;
+}
+    
